@@ -1,14 +1,14 @@
 const translations = {
   fr: {
     // Header & About
-    "header.job": "Chef de Projet Informatique / Développeuse Informatique",
+    "header.job": "Ingénieur Data",
     "header.degree": "Master 2 Méthodes Informatiques Appliquées à la Gestion des Entreprises MIAGE",
     "about.title": "À propos",
     "about.description": "Diplômée d'un Master MIAGE (Méthodes Informatiques Appliquées à la Gestion des Entreprises), spécialisée en Informatique, Gestion d'Entreprises et Applications métiers. J’évolue à l’interface entre les équipes techniques et les utilisateurs, avec une expérience significative en support, développement et pilotage applicatif.",
 
     // Expériences
     "experience.title": "Expériences professionnelles",
-    "experience.job1.title": "Chef de projet Informatique",
+    "experience.job1.title": "Chef de projet IT et Data",
     "experience.job1.company": "Veolia Energie Performance",
     "experience.job1.date": "Sept. 2024 – Août 2026",
     "experience.job1.intro": "Intégrée à la DSI au sein de l’équipe Solutions Digitales aux Opérations, avec un rôle mêlant évolution applicative, support utilisateurs et amélioration continue.",
