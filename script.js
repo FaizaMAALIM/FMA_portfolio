@@ -8,17 +8,19 @@ const translations = {
 
     // Expériences
     "experience.title": "Expériences professionnelles",
-    "experience.job1.title": "Chef de projet IT et Data",
+    "experience.job1.title": "Développeur Data et Cloud",
     "experience.job1.company": "Veolia Energie Performance",
     "experience.job1.date": "Sept. 2024 – Août 2026",
-    "experience.job1.intro": "Intégrée à la DSI au sein de l’équipe Solutions Digitales aux Opérations, avec un rôle mêlant évolution applicative, support utilisateurs et amélioration continue.",
-    "experience.job1.task1": "Gestion de projets applicatifs (GMAO, portail client)",
-    "experience.job1.task2": "Analyse des besoins métiers et mise en œuvre d’une application métier dédiée aux techniciens, centralisant la gestion des équipements, des sites, des interventions et des plannings opérationnels.",
-    "experience.job1.task3": "Ajout de nouvelles fonctionnalités sur des applications existantes",
-    "experience.job1.task4": "Amélioration et optimisation de fonctionnalités en production",
-    "experience.job1.task5": "Correction de bugs et résolution d’anomalies",
-    "experience.job1.task6": "Support utilisateurs et traitement de tickets clients",
-    "experience.job1.task7": "Mise en place et suivi d’indicateurs KPI et tableaux de bord",
+
+  "experience.job1.intro": "Intégré à la DSI dans un environnement industriel, avec un rôle orienté Data Engineering, automatisation des flux de données, intégration cloud et pilotage de la performance métier.",
+  "experience.job1.task1": "Pipelines ETL et automatisation : conception et mise en production d'un flux Python connectant un outil RH à la GMAO via SFTP, API REST, Cloud Storage et Cloud Scheduler, avec environ 12 500 lignes traitées par exécution.",
+  "experience.job1.task2": "Cloud GCP et Data Quality : développement d'une Cloud Function Python intégrant l'API Keycloak pour automatiser la détection des anomalies d'accès et centraliser les données IAM dans BigQuery.",
+  "experience.job1.task3": "BigQuery et ingestion de données : refonte d'exports métiers en SQL et Python (Pandas, Cloud Storage) et ingestion de réclamations clients dans une couche brute BigQuery.",
+  "experience.job1.task4": "ELT, BI et FinOps : consolidation de 6 sources de données (APIs, BigQuery, Google Sheets) via Google Apps Script vers Looker Studio, avec le suivi d'environ 6 400 utilisateurs et l'identification de 2 500 à 2 700 € d'économies mensuelles potentielles sur les licences.",
+  "experience.job1.task5": "Business Intelligence : conception et développement de tableaux de bord KPI métiers dédiés au suivi de la satisfaction client et de la maintenance.",
+  "experience.job1.task6": "Interface métier / IT : recueil et analyse des besoins, coordination des équipes opérationnelles et IT, rédaction de documentation technique et suivi des projets en méthodologie Agile.",
+  "experience.job1.task7": "Stack technique : GCP (BigQuery, Cloud Functions, Cloud Storage, Cloud Scheduler), Firestore, Python, SQL, Pandas, Google Apps Script, Looker Studio, API REST, Git / GitLab, Keycloak, Excel / VBA."
+
 
     "experience.job2.title": "Développement et Support Informatique",
     "experience.job2.company": "dDruid – Solutions IoT",
